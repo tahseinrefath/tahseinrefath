@@ -1,0 +1,102 @@
+{
+  "username": "tahseinrefath",
+  "name": "TAHSEIN",
+  "fullName": "Tahsein Refath M",
+  "role": "Software Developer  /  Python Developer  /  Data Analyst",
+  "location": "Bengaluru, India",
+  "education": "B.Sc. Computer Science (Data Science), 2026",
+  "about": [
+    "Building AI-powered applications and sharpening software development skills.",
+    "Exploring Generative AI, Agentic AI and Prompt Engineering.",
+    "Developed AI Business Detective and Digital Lost & Found.",
+    "Completed B.Sc. Computer Science (Data Science) in 2026.",
+    "Completed R Programming Internship at NPRO Technologies in 2024."
+  ],
+  "stack": [
+    "Python",
+    "Flask",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React.js",
+    "MySQL",
+    "SQL",
+    "Power BI",
+    "MS Excel",
+    "R Programming",
+    "Pandas",
+    "NumPy",
+    "Git",
+    "GitHub",
+    "REST APIs"
+  ],
+  "projects": [
+    {
+      "name": "Nehru Canteen Management System",
+      "description": "Online canteen ordering, payment and token-based order tracking.",
+      "language": "Python",
+      "tags": [
+        "Flask",
+        "MySQL",
+        "JavaScript"
+      ],
+      "url": ""
+    },
+    {
+      "name": "AI Business Detective",
+      "description": "Business analytics for cleaning, insights and anomaly detection.",
+      "language": "Python",
+      "tags": [
+        "Flask",
+        "Pandas",
+        "NumPy"
+      ],
+      "url": "https://ai-business-detective.tahseinrifath.workers.dev/"
+    },
+    {
+      "name": "Digital Lost & Found",
+      "description": "A digital platform for reporting, searching and recovering lost items.",
+      "language": "Python",
+      "tags": [
+        "HTML",
+        "CSS",
+        "MySQL"
+      ],
+      "url": "https://digital-lost-found.tahseinrifath.workers.dev/"
+    },
+    {
+      "name": "Xtra Construction",
+      "description": "A responsive construction company website with a modern interface.",
+      "language": "",
+      "tags": [],
+      "url": "https://github.com/tahseinrefath/xtra-construction",
+      "demo": "https://xtra-construction.netlify.app/"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/tahseinrefath"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/tahsein-refath-m"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://tahseinrefath.github.io/TAHSEIN-RIFATH-.M-Portfolio/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:m.tahseinrifath@gmail.com"
+    },
+    {
+      "label": "Instagram",
+      "url": ""
+    }
+  ],
+  "highlights": [
+    "1st Prize for an academic project",
+    "Co-authored two Machine Learning research papers"
+  ]
+}
