@@ -36,9 +36,10 @@ for(const theme of ['dark','light']){
  c+=text(374,246,config.fullName,23,p.text,'font-weight="bold"')+text(374,282,config.role,17,p.text)+sq(374,311,9,p.grid[3])+text(393,320,config.location+'  /  '+config.education,14,p.sub);
  await write('header',1280,380,p,c,theme);
  // About
- c=heading('about',p,0,'git log --graph');c+=rect(40,92,3,212,p.grid[2],1);
- config.about.forEach((msg,i)=>{let y=104+i*48;let hash=crypto.createHash('sha1').update(msg).digest('hex').slice(0,7);c+=sq(35,y-9,13,p.grid[3],i*5)+text(70,y,hash,14,p.sub)+text(155,y,i===0?'(HEAD → main)':'',14,p.grid[3])+text(i===0?305:155,y,msg,16,p.text)});
- c+=text(35,349,config.highlights.join('   /   '),13,p.sub); await write('about',1280,385,p,c,theme);
+ const aboutStep=46,aboutStart=104,aboutLast=aboutStart+Math.max(0,config.about.length-1)*aboutStep;
+ c=heading('about',p,0,'git log --graph');c+=rect(40,92,3,Math.max(40,aboutLast-92),p.grid[2],1);
+ config.about.forEach((msg,i)=>{let y=aboutStart+i*aboutStep;let hash=crypto.createHash('sha1').update(msg).digest('hex').slice(0,7);c+=sq(35,y-9,13,p.grid[3],i*5)+text(70,y,hash,14,p.sub)+text(155,y,i===0?'(HEAD → main)':'',14,p.grid[3])+text(i===0?305:155,y,msg,16,p.text)});
+ c+=text(35,aboutLast+45,config.highlights.join('   /   '),13,p.sub); await write('about',1280,aboutLast+80,p,c,theme);
  // Stack
  c=heading('stack',p,0,'16 tools / one toolkit');let items=config.stack.slice(0,16); items.forEach((name,i)=>{let x=32+(i%8)*152,y=76+Math.floor(i/8)*125;c+=rect(x,y,138,110,p.tile,10,`stroke="${p.border}" class="pop" style="animation-delay:${i*.06}s"`)+icon(name,x+53,y+19,32,p)+text(x+69,y+91,name,12,p.text,'text-anchor="middle"');});await write('stack',1280,352,p,c,theme);
  // Skill Levels Bar Chart
