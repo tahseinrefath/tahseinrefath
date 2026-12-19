@@ -87,7 +87,9 @@ if(certs.length){
  md+=`\n${pic('certificates-heading','Certificates and awards')}\n\n`;
  for(let i=0;i<certs.length;i++){const cert=certs[i],image=pic(`cert-${i+1}`,cert.name+' — '+cert.issuer,'49%');md+=cert.url?`<a href="${escape(cert.url)}">\n${image}\n</a>`:image;md+=i%2?'\n\n':'\n';}
 }
-md+='\n';for(let i=0;i<config.links.length;i++){let l=config.links[i];if(!l.url)continue;md+=`<a href="${escape(l.url)}">\n${pic(`link-${i+1}`,l.label,'23%')}\n</a>\n`;}
+const activeLinks=config.links.filter(l=>l.url);
+const linkW=activeLinks.length===5?'19%':'23%';
+md+='\n';for(let i=0;i<config.links.length;i++){let l=config.links[i];if(!l.url)continue;md+=`<a href="${escape(l.url)}">\n${pic(`link-${i+1}`,l.label,linkW)}\n</a>\n`;}
 md+=`\n${pic('footer','Git push: Everything up-to-date')}\n`;
 await fs.writeFile(new URL('README.md',root),md);
 console.log(`Rendered ${config.projects.length} projects for both themes. ${data.sample?'No GitHub data; placeholder cards clearly marked.':'Real GitHub data used.'} ${avatar?'Photo loaded.':'Add profile/avatar.jpg for a portrait.'}`);

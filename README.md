@@ -125,28 +125,35 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
-  <img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23%">
+  <img alt="GitHub" src="profile/cards/link-1-dark.svg" width="19%">
 </picture>
 </a>
 <a href="https://linkedin.com/in/tahsein-refath-m">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
-  <img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="23%">
+  <img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="19%">
 </picture>
 </a>
 <a href="https://tahseinrefath.github.io/TAHSEIN-RIFATH-.M-Portfolio/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
-  <img alt="Portfolio" src="profile/cards/link-3-dark.svg" width="23%">
+  <img alt="Portfolio" src="profile/cards/link-3-dark.svg" width="19%">
 </picture>
 </a>
 <a href="mailto:m.tahseinrifath@gmail.com">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
-  <img alt="Email" src="profile/cards/link-4-dark.svg" width="23%">
+  <img alt="Email" src="profile/cards/link-4-dark.svg" width="19%">
+</picture>
+</a>
+<a href="./Tahsein%20Refath%20m_BSC%20CSDS.pdf">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-5-light.svg">
+  <img alt="Resume" src="profile/cards/link-5-dark.svg" width="19%">
 </picture>
 </a>
 
