@@ -19,6 +19,12 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/skills-chart-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/skills-chart-light.svg">
+  <img alt="Skill levels bar chart" src="profile/cards/skills-chart-dark.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
   <img alt="GitHub public statistics; sample placeholder when unavailable" src="profile/cards/stats-dark.svg" width="49%">

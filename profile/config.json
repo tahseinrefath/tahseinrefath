@@ -142,5 +142,22 @@
       "detail": "Intra-Collegiate Tech Fest",
       "url": ""
     }
+  ],
+  "skillLevels": [
+    { "name": "Python", "level": 90, "tier": "core" },
+    { "name": "HTML & CSS", "level": 85, "tier": "core" },
+    { "name": "SQL & MySQL", "level": 85, "tier": "core" },
+    { "name": "Flask", "level": 80, "tier": "core" },
+    { "name": "Pandas & NumPy", "level": 80, "tier": "core" },
+    { "name": "MS Excel", "level": 80, "tier": "core" },
+    { "name": "Git & GitHub", "level": 80, "tier": "core" },
+    { "name": "Power BI", "level": 75, "tier": "core" },
+    { "name": "JavaScript", "level": 75, "tier": "core" },
+    { "name": "Scikit-learn", "level": 70, "tier": "core" },
+    { "name": "Tableau", "level": 70, "tier": "core" },
+    { "name": "R Programming", "level": 45, "tier": "learning" },
+    { "name": "React.js", "level": 40, "tier": "learning" },
+    { "name": "Node.js", "level": 40, "tier": "learning" },
+    { "name": "MongoDB", "level": 40, "tier": "learning" }
   ]
 }
