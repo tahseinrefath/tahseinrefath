@@ -204,5 +204,84 @@
       }
     ],
     "footer": "Prompt Engineering   /   Smart Tool Selection   /   Human Review   /   Full Ownership"
+  },
+  "architecture": {
+    "columns": [
+      {
+        "title": "FULL-STACK WEB APPS",
+        "layers": [
+          "HTML / CSS / JavaScript",
+          "Python & Flask Backend",
+          "MySQL Database"
+        ]
+      },
+      {
+        "title": "DATA & BI ANALYTICS",
+        "layers": [
+          "Raw CSV / SQL / Excel",
+          "Pandas, NumPy & Scikit-learn",
+          "Power BI & Tableau Dashboards"
+        ]
+      },
+      {
+        "title": "AI-ASSISTED SOLUTIONS",
+        "layers": [
+          "Clear Prompt & Spec",
+          "Rapid Prototype Build",
+          "Human Review, Test & Own"
+        ]
+      }
+    ],
+    "footer": "Clean Code   /   Structured Data   /   Verified Output"
+  },
+  "milestones": [
+    {
+      "year": "2024",
+      "items": [
+        "R Intern — NPRO Technologies",
+        "IBM Python for Data Science",
+        "LearnQuest Intro to Java"
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        "Infosys Springboard IoT",
+        "IIT Bombay R Training (92.5%)",
+        "MERN Add-on & Hackathon"
+      ]
+    },
+    {
+      "year": "2026",
+      "items": [
+        "B.Sc. CS (Data Science) 7.1 CGPA",
+        "1st Prize — Celestra'26 Expo",
+        "2 ML Research Papers"
+      ]
+    }
+  ],
+  "projectImpacts": [
+    {
+      "name": "Nehru Canteen",
+      "impact": "1st Prize @ Celestra'26 — Token-based ordering cuts queues."
+    },
+    {
+      "name": "AI Business Detective",
+      "impact": "Automated cleaning, KPIs & IsolationForest anomalies."
+    },
+    {
+      "name": "Digital Lost & Found",
+      "impact": "Centralized MySQL search for fast item recovery."
+    },
+    {
+      "name": "Personal Portfolio",
+      "impact": "Animated ID-card UI deployed on GitHub Pages."
+    }
+  ],
+  "recruiter": {
+    "status": "Immediate Joiner — Available Now",
+    "roles": "Python · Software · Web App Dev · Data Analyst",
+    "locations": "Chennai · Bangalore · Coimbatore",
+    "contact": "Kumbakonam, India  ·  m.tahseinrifath@gmail.com"
   }
 }

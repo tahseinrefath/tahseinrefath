@@ -8,7 +8,7 @@ const root=new URL('../',import.meta.url), config=JSON.parse(await fs.readFile(n
 let data;try{data=JSON.parse(await fs.readFile(new URL('./data/github.json',import.meta.url),'utf8'));if(data.username!==config.username)throw Error('different user');}catch{data={sample:true,days:[],languages:[]};}
 const out=new URL('./cards/',import.meta.url); await fs.mkdir(out,{recursive:true});
 const srcFont=await fs.readFile(new URL('../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff',import.meta.url));
-const font=await subsetFont(srcFont, 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,:;!?/\\|()[]{}+-_→&%#@\'"—–×•', {targetFormat:'woff'});
+const font=await subsetFont(srcFont, 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,:;!?/\\|()[]{}+-_→↓&%#@\'"—–×•', {targetFormat:'woff'});
 const font64=font.toString('base64');
 const pal={dark:{bg:'#140A0B',border:'#2E1A1C',text:'#FBF3EC',sub:'#C1A4A0',grid:['#24100F','#5A0D12','#9A1218','#E1141A','#FF5A5E'],tile:'#201011'},light:{bg:'#FBF3EC',border:'#EAD3CC',text:'#1E0B0C',sub:'#745550',grid:['#F1E2DD','#F7C6BF','#F08A80','#E1141A','#9A0B10'],tile:'#F8EAE4'}};
 const escape=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -72,6 +72,60 @@ for(const theme of ['dark','light']){
   c+=text(36,308,aiw.footer,13,p.sub);
   await write('ai-workflow',1280,334,p,c,theme);
  }
+ // Plan 1: Architecture Blueprint (How I Build)
+ const arch=config.architecture;
+ if(arch&&arch.columns?.length){
+  c=heading('how i build',p,0,'architecture / end-to-end systems');
+  arch.columns.forEach((col,i)=>{
+   const x=36+i*410,y=74,w=388,h=204;
+   c+=rect(x,y,w,h,p.tile,10,`stroke="${p.border}" class="pop" style="animation-delay:${i*0.08}s"`);
+   c+=sq(x+18,y+20,10,p.grid[3],i*3)+text(x+36,y+30,col.title,13,p.text,'font-weight="bold"');
+   col.layers.forEach((ly,j)=>{
+    const lyY=y+54+j*48;
+    c+=rect(x+18,lyY,w-36,32,p.bg,6,`stroke="${p.border}"`)+text(x+w/2,lyY+21,ly,13,j===1?p.text:p.sub,'text-anchor="middle"');
+    if(j<col.layers.length-1)c+=text(x+w/2,lyY+45,'↓',12,p.grid[3],'text-anchor="middle" font-weight="bold"');
+   });
+  });
+  c+=text(36,308,arch.footer,13,p.sub);
+  await write('architecture',1280,334,p,c,theme);
+ }
+ // Plan 2: Milestones Timeline
+ const ms=config.milestones||[];
+ if(ms.length){
+  c=heading('milestones',p,0,'education, internship & research / 2024 — 2026');
+  c+=rect(54,96,1172,3,p.grid[2],1);
+  ms.forEach((m,i)=>{
+   const x=36+i*410,y=118,w=388,h=158;
+   c+=sq(x+18,91,13,p.grid[3],i*5)+text(x+40,83,m.year,16,p.text,'font-weight="bold"');
+   c+=rect(x,y,w,h,p.tile,10,`stroke="${p.border}" class="pop" style="animation-delay:${i*0.08}s"`);
+   m.items.forEach((it,j)=>{c+=sq(x+18,y+32+j*42,7,p.grid[2],i+j)+text(x+35,y+39+j*42,it,13,p.text);});
+  });
+  await write('timeline',1280,304,p,c,theme);
+ }
+ // Plan 4: Project Impact & Outcomes
+ const imps=config.projectImpacts||[];
+ if(imps.length){
+  c=heading('project impact',p,0,'outcomes & real-world results');
+  imps.forEach((im,i)=>{
+   const x=36+i*307,y=74,w=285,h=142;
+   c+=rect(x,y,w,h,p.tile,10,`stroke="${p.border}" class="pop" style="animation-delay:${i*0.07}s"`);
+   c+=sq(x+18,y+20,10,p.grid[3],i*3)+text(x+36,y+30,`0${i+1}  ${im.name}`,13,p.text,'font-weight="bold"');
+   wrap(im.impact,32).slice(0,3).forEach((ln,j)=>{c+=text(x+18,y+64+j*24,ln,13,p.sub);});
+  });
+  await write('project-impact',1280,242,p,c,theme);
+ }
+ // Plan 3: Recruiter Quick-Scan (Open to Work)
+ const rec=config.recruiter;
+ if(rec){
+  c=heading('open to work',p,0,'recruiter quick-scan / immediate joiner');
+  const boxes=[['STATUS',rec.status],['TARGET ROLES',rec.roles],['PREFERRED LOCATIONS',rec.locations],['BASE & CONTACT',rec.contact]];
+  boxes.forEach(([k,v],i)=>{
+   const col=i%2,row=Math.floor(i/2),x=36+col*614,y=74+row*80,w=594,h=66;
+   c+=rect(x,y,w,h,p.tile,10,`stroke="${p.border}" class="pop" style="animation-delay:${i*0.06}s"`);
+   c+=sq(x+18,y+18,8,p.grid[3],i)+text(x+34,y+26,k,11,p.sub,'font-weight="bold"')+text(x+18,y+49,v,14,p.text,'font-weight="bold"');
+  });
+  await write('recruiter',1280,252,p,c,theme);
+ }
  // Stats
  c=heading('stats',p,0,data.sample?'Sample data · awaiting GitHub':'public GitHub data');let stats=[['COMMITS',data.commits],['PRs',data.prs],['ISSUES',data.issues],['STARS',data.stars],['REPOS',data.repos]];
  stats.forEach(([n,v],i)=>{let x=56+i*113;let height=v==null?0:Math.max(1,Math.round(Math.log10(v+1)*3));height=Math.min(12,height);for(let j=0;j<12;j++)c+=sq(x,260-j*14,30,j<height?p.grid[3]:p.grid[0],i+j);c+=text(x+15,75,v==null?'—':String(v),18,p.text,'text-anchor="middle" font-weight="bold"')+text(x+15,299,n,10,p.sub,'text-anchor="middle"')});await write('stats',630,330,p,c,theme);
@@ -96,12 +150,18 @@ for(const theme of ['dark','light']){
  c=heading('terminal',p,0,'profile / connected')+text(32,96,'$ git push origin main',18,p.text);for(let i=0;i<42;i++)c+=sq(32+i*18,123,13,p.grid[i<38?3:1],i);c+=text(32,183,'Everything up-to-date',15,p.sub)+text(1240,183,'BUILD  /  LEARN  /  REPEAT',12,p.sub,'text-anchor="end"');await write('footer',1280,215,p,c,theme);
 }
 const pic=(name,alt,width='100%')=>`<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">\n  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg">\n  <img alt="${escape(alt)}" src="profile/cards/${name}-dark.svg" width="${width}">\n</picture>`;
-let md=`<!-- Generated by profile/render.mjs. Edit profile/config.json instead. -->\n\n${pic('header','Tahsein Refath M — Software Developer, Python Developer and Data Analyst')}\n\n${pic('about','About Tahsein, shown as a git log')}\n\n${pic('stack','Technical stack: '+config.stack.join(', '))}\n\n${(config.skillLevels||[]).length?pic('skills-chart','Skill levels bar chart')+'\n\n':''}${config.aiWorkflow?pic('ai-workflow','AI workflow: prompt, build, review and own')+'\n\n':''}${pic('stats','GitHub public statistics; sample placeholder when unavailable','49%')} ${pic('languages','Programming languages by repository bytes; sample placeholder when unavailable','49%')}\n\n${pic('streak','Contribution activity and streak over the last year')}\n\n${pic('projects-heading','Selected projects')}\n\n`;
+let md=`<!-- Generated by profile/render.mjs. Edit profile/config.json instead. -->\n\n${pic('header','Tahsein Refath M — Software Developer, Python Developer and Data Analyst')}\n\n${pic('about','About Tahsein, shown as a git log')}\n\n${pic('stack','Technical stack: '+config.stack.join(', '))}\n\n${(config.skillLevels||[]).length?pic('skills-chart','Skill levels bar chart')+'\n\n':''}${config.architecture?pic('architecture','How I build: full-stack, data analytics and AI')+'\n\n':''}${config.aiWorkflow?pic('ai-workflow','AI workflow: prompt, build, review and own')+'\n\n':''}${(config.milestones||[]).length?pic('timeline','Education, internship and research milestones 2024-2026')+'\n\n':''}${pic('stats','GitHub public statistics; sample placeholder when unavailable','49%')} ${pic('languages','Programming languages by repository bytes; sample placeholder when unavailable','49%')}\n\n${pic('streak','Contribution activity and streak over the last year')}\n\n${pic('projects-heading','Selected projects')}\n\n`;
 for(let i=0;i<config.projects.length;i++){const p=config.projects[i],image=pic(`project-${i+1}`,p.name+': '+p.description,'49%');md+=p.url?`<a href="${escape(p.url)}">\n${image}\n</a>`:image;md+=i%2?'\n\n':'\n';}
+if((config.projectImpacts||[]).length){
+ md+=`\n${pic('project-impact','Project impact and real-world outcomes')}\n\n`;
+}
 const certs=config.certificates||[];
 if(certs.length){
  md+=`\n${pic('certificates-heading','Certificates and awards')}\n\n`;
  for(let i=0;i<certs.length;i++){const cert=certs[i],image=pic(`cert-${i+1}`,cert.name+' — '+cert.issuer,'49%');md+=cert.url?`<a href="${escape(cert.url)}">\n${image}\n</a>`:image;md+=i%2?'\n\n':'\n';}
+}
+if(config.recruiter){
+ md+=`\n${pic('recruiter','Open to work: Immediate Joiner — Chennai, Bangalore, Coimbatore')}\n\n`;
 }
 const activeLinks=config.links.filter(l=>l.url);
 const linkW=activeLinks.length===5?'19%':'23%';

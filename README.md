@@ -25,9 +25,21 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/architecture-light.svg">
+  <img alt="How I build: full-stack, data analytics and AI" src="profile/cards/architecture-dark.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/ai-workflow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/ai-workflow-light.svg">
   <img alt="AI workflow: prompt, build, review and own" src="profile/cards/ai-workflow-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/timeline-light.svg">
+  <img alt="Education, internship and research milestones 2024-2026" src="profile/cards/timeline-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -82,6 +94,13 @@
 
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-impact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-impact-light.svg">
+  <img alt="Project impact and real-world outcomes" src="profile/cards/project-impact-dark.svg" width="100%">
+</picture>
+
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/certificates-heading-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/certificates-heading-light.svg">
   <img alt="Certificates and awards" src="profile/cards/certificates-heading-dark.svg" width="100%">
@@ -124,6 +143,13 @@
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-6-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-6-light.svg">
   <img alt="Celestra '26 — Software Expo (1st Place) — Nehru Arts and Science College, Coimbatore" src="profile/cards/cert-6-dark.svg" width="49%">
+</picture>
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/recruiter-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/recruiter-light.svg">
+  <img alt="Open to work: Immediate Joiner — Chennai, Bangalore, Coimbatore" src="profile/cards/recruiter-dark.svg" width="100%">
 </picture>
 
 
