@@ -69,6 +69,52 @@
 </a>
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/certificates-heading-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/certificates-heading-light.svg">
+  <img alt="Certificates and awards" src="profile/cards/certificates-heading-dark.svg" width="100%">
+</picture>
+
+<a href="https://coursera.org/verify/A6S1KHXP0Q0P">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-1-light.svg">
+  <img alt="Python for Data Science, AI &amp; Development — IBM / Coursera" src="profile/cards/cert-1-dark.svg" width="49%">
+</picture>
+</a>
+<a href="https://coursera.org/verify/E6UW7O5TLTRP">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-2-light.svg">
+  <img alt="Introduction to Java — LearnQuest / Coursera" src="profile/cards/cert-2-dark.svg" width="49%">
+</picture>
+</a>
+
+<a href="https://verify.onwingspan.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-3-light.svg">
+  <img alt="IoT Edge Computing and IoT Analytics — Infosys Springboard" src="profile/cards/cert-3-dark.svg" width="49%">
+</picture>
+</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-4-light.svg">
+  <img alt="Full Stack Development using MERN — Nehru Arts and Science College &amp; Professors Academy" src="profile/cards/cert-4-dark.svg" width="49%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-5-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-5-light.svg">
+  <img alt="R Training — Spoken Tutorial Project, IIT Bombay" src="profile/cards/cert-5-dark.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/cert-6-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/cert-6-light.svg">
+  <img alt="Celestra '26 — Software Expo (1st Place) — Nehru Arts and Science College, Coimbatore" src="profile/cards/cert-6-dark.svg" width="49%">
+</picture>
+
+
 <a href="https://github.com/tahseinrefath">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">

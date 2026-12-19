@@ -98,5 +98,49 @@
   "highlights": [
     "1st Prize for an academic project",
     "Co-authored two Machine Learning research papers"
+  ],
+  "certificates": [
+    {
+      "name": "Python for Data Science, AI & Development",
+      "issuer": "IBM / Coursera",
+      "date": "Dec 12, 2024",
+      "detail": "Coursera Verified",
+      "url": "https://coursera.org/verify/A6S1KHXP0Q0P"
+    },
+    {
+      "name": "Introduction to Java",
+      "issuer": "LearnQuest / Coursera",
+      "date": "Dec 13, 2024",
+      "detail": "Coursera Verified",
+      "url": "https://coursera.org/verify/E6UW7O5TLTRP"
+    },
+    {
+      "name": "IoT Edge Computing and IoT Analytics",
+      "issuer": "Infosys Springboard",
+      "date": "Feb 24, 2025",
+      "detail": "Course Completion",
+      "url": "https://verify.onwingspan.com"
+    },
+    {
+      "name": "Full Stack Development using MERN",
+      "issuer": "Nehru Arts and Science College & Professors Academy",
+      "date": "Feb 2025",
+      "detail": "Add-on Course",
+      "url": ""
+    },
+    {
+      "name": "R Training",
+      "issuer": "Spoken Tutorial Project, IIT Bombay",
+      "date": "Mar 10, 2025",
+      "detail": "Score: 92.50% / 2 Credits",
+      "url": ""
+    },
+    {
+      "name": "Celestra '26 — Software Expo (1st Place)",
+      "issuer": "Nehru Arts and Science College, Coimbatore",
+      "date": "Mar 2, 2026",
+      "detail": "Intra-Collegiate Tech Fest",
+      "url": ""
+    }
   ]
 }
