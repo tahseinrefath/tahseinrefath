@@ -25,6 +25,12 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/ai-workflow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/ai-workflow-light.svg">
+  <img alt="AI workflow: prompt, build, review and own" src="profile/cards/ai-workflow-dark.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
   <img alt="GitHub public statistics; sample placeholder when unavailable" src="profile/cards/stats-dark.svg" width="49%">

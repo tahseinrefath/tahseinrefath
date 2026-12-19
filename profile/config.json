@@ -162,5 +162,47 @@
     { "name": "React.js", "level": 40, "tier": "learning" },
     { "name": "Node.js", "level": 40, "tier": "learning" },
     { "name": "MongoDB", "level": 40, "tier": "learning" }
-  ]
+  ],
+  "aiWorkflow": {
+    "tagline": "AI accelerates execution — I stay in control of architecture, logic & quality.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "PROMPT & GUIDE",
+        "points": [
+          "Clear, accurate prompts",
+          "Define exact requirements",
+          "Pick the right AI tool"
+        ]
+      },
+      {
+        "num": "02",
+        "title": "AI-ASSISTED BUILD",
+        "points": [
+          "Build websites & web apps",
+          "Accelerate prototyping",
+          "Iterate with precision"
+        ]
+      },
+      {
+        "num": "03",
+        "title": "REVIEW & CONTROL",
+        "points": [
+          "Understand every solution",
+          "Verify, test & debug output",
+          "No blind AI dependency"
+        ]
+      },
+      {
+        "num": "04",
+        "title": "SHIP WITH OWNERSHIP",
+        "points": [
+          "Refine to fit real goals",
+          "Ensure reliable results",
+          "Full control end-to-end"
+        ]
+      }
+    ],
+    "footer": "Prompt Engineering   /   Smart Tool Selection   /   Human Review   /   Full Ownership"
+  }
 }
